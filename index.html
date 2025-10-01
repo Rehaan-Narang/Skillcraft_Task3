@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic-Tac-Toe Game</title>
+  <!-- Import font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="title">
+      <h1>Tic Tac Toe</h1>
+    </section>
+    <section class="display">
+      Player <span class="display-player playerX">X</span>'s turn
+    </section>
+
+    <div class="scoreboard">
+      <div>X Wins: <span id="xScore">0</span></div>
+      <div>O Wins: <span id="oScore">0</span></div>
+      <div>Ties: <span id="tieScore">0</span></div>
+    </div>
+
+    <section class="container">
+      <div data-cell-index="0" class="cell"></div>
+      <div data-cell-index="1" class="cell"></div>
+      <div data-cell-index="2" class="cell"></div>
+      <div data-cell-index="3" class="cell"></div>
+      <div data-cell-index="4" class="cell"></div>
+      <div data-cell-index="5" class="cell"></div>
+      <div data-cell-index="6" class="cell"></div>
+      <div data-cell-index="7" class="cell"></div>
+      <div data-cell-index="8" class="cell"></div>
+    </section>
+    <section class="display announcer"></section>
+    <section class="controls">
+      <button id="restartButton">Restart</button>
+    </section>
+  </main>
+<script src="script.js"></script>
+</body>
+</html>
